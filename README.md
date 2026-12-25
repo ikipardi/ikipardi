@@ -38,3 +38,7 @@ agent skill libraries, and fast static websites that are easy to maintain.
 
 Open to remote collaboration on AI automation, creator-commerce systems,
 and small-business websites.
+
+## License
+
+MIT — see [LICENSE](LICENSE).
