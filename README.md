@@ -25,6 +25,7 @@ agent skill libraries, and fast static websites that are easy to maintain.
 | Project | What it is | Stack |
 | --- | --- | --- |
 | [Clean-Room Agent Skills](https://github.com/ikipardi/clean-room-agent-skills) | 47 audited AI agent skills for content operations, small-business websites, research verification, and safe automation — every pattern license-checked and rewritten clean-room | Markdown, agent workflows |
+| [Muse Creator-Commerce Playbooks](https://github.com/ikipardi/muse-creator-commerce-playbooks) | 14 field-tested playbooks from real creator-commerce operations: entertainment Pages, affiliate disclosure, Pinterest cadence, KDP, stock media, and honest agent operations | Markdown, agent workflows |
 | [Es Teler Malang Berkah](https://github.com/ikipardi/estelermalang.github.io) | One-page website for a local dessert drink stall, with menu, ordering link, and embedded map | HTML, CSS |
 | [Snake EthOS Game](https://github.com/ikipardi/snake-ethos-game) | Browser snake game with keyboard and swipe controls, pause/restart, and session best score | HTML, CSS, JavaScript |
 | [Portfolio](https://faridhawami.pages.dev/) | My portfolio and current work | Cloudflare Pages |
